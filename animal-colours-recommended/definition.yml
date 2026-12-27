@@ -1,0 +1,16 @@
+name: animal-colours-recommended
+display-name: Animal Colours Recommended
+author: Monsterfish
+version: 1.0.1
+type: plugin
+game:
+- SHC==1.41
+- SHCE==1.41
+family:
+- name: animal-colours
+meta:
+  version: 1.0.0
+dependencies:
+  framework: '>=3.0.7'
+  frontend: '>=1.0.17'
+  animal-colours: ^1.0.1

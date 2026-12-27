@@ -1,0 +1,34 @@
+meta:
+  version: 1.0.0
+config-sparse:
+  modules:
+    animal-colours:
+      config:
+        enabled:
+          contents:
+            suggested-value: true
+        camels:
+          contents:
+            suggested-value: true
+        deer:
+          contents:
+            suggested-value: true
+        lions:
+          contents:
+            suggested-value: true
+        cows:
+          contents:
+            suggested-value: true
+        oxen:
+          contents:
+            suggested-value: true
+        chickens:
+          contents:
+            suggested-value: true
+        dogs:
+          contents:
+            suggested-value: true
+        horses:
+          contents:
+            suggested-value: true
+  plugins: {}

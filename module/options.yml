@@ -1,0 +1,87 @@
+options:
+- display: GroupBox
+  category: [Animal Colours]
+  header: '{{group}}'
+  text: '{{group_descr}}'
+  hasHeader: true
+  children:
+  - url: animal-colours.enabled
+    name: animal-colours-enabled
+    text: '{{enabled}}'
+    tooltip: '{{enabled_tooltip}}'
+    display: Switch
+    contents:
+      type: boolean
+      value: true
+  - url: animal-colours.camels
+    name: animal-colours-camels
+    text: '{{camels}}'
+    tooltip: '{{camels_tooltip}}'
+    display: Switch
+    contents:
+      type: boolean
+      value: true
+  - url: animal-colours.deer
+    name: animal-colours-deer
+    text: '{{deer}}'
+    tooltip: '{{deer_tooltip}}'
+    display: Switch
+    contents:
+      type: boolean
+      value: true
+  - url: animal-colours.lions
+    name: animal-colours-lions
+    text: '{{lions}}'
+    tooltip: '{{lions_tooltip}}'
+    display: Switch
+    contents:
+      type: boolean
+      value: true
+  - url: animal-colours.cows
+    name: animal-colours-cows
+    text: '{{cows}}'
+    tooltip: '{{cows_tooltip}}'
+    display: Switch
+    contents:
+      type: boolean
+      value: true
+  - url: animal-colours.oxen
+    name: animal-colours-oxen
+    text: '{{oxen}}'
+    tooltip: '{{oxen_tooltip}}'
+    display: Switch
+    contents:
+      type: boolean
+      value: true
+  - url: animal-colours.chickens
+    name: animal-colours-chickens
+    text: '{{chickens}}'
+    tooltip: '{{chickens_tooltip}}'
+    display: Switch
+    contents:
+      type: boolean
+      value: true
+  - url: animal-colours.dogs
+    name: animal-colours-dogs
+    text: '{{dogs}}'
+    tooltip: '{{dogs_tooltip}}'
+    display: Switch
+    contents:
+      type: boolean
+      value: true
+  - url: animal-colours.horses
+    name: animal-colours-horses
+    text: '{{horses}}'
+    tooltip: '{{horses_tooltip}}'
+    display: Switch
+    contents:
+      type: boolean
+      value: true
+  - url: animal-colours.townspeople
+    name: animal-colours-townspeople
+    text: '{{townspeople}}'
+    tooltip: '{{townspeople_tooltip}}'
+    display: Switch
+    contents:
+      type: boolean
+      value: false

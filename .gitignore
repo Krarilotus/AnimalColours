@@ -1,0 +1,6 @@
+# Only the module is published: the graphics and the scripts that make them stay local
+/*
+!/.gitignore
+!/README.md
+!/module/
+!/animal-colours-recommended/
